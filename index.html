@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Informações de atendimento — Multiverso Estúdio</title>
+  <title>Informações de atendimento — Multiverso Estúdio (v2)</title>
   <meta name="description" content="Informações públicas de atendimento, catálogo, orçamento, prazos e retirada da Loja Multiverso Estúdio (Personalizados).">
   <style>
     *, *::before, *::after {
@@ -138,6 +138,114 @@
       margin: 0;
     }
 
+
+    .versao {
+      display: inline-block;
+      margin: 0 0 12px;
+      padding: 3px 10px;
+      border: 1px solid #111111;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .tag-ok {
+      display: inline-block;
+      margin-left: 6px;
+      padding: 1px 8px;
+      border: 1px dashed #111111;
+      background-color: #f5f5f5;
+      font-size: 0.78rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .caixa {
+      margin: 0 0 14px;
+      padding: 12px 14px;
+      border-left: 3px solid #111111;
+      background-color: #f5f5f5;
+      font-size: 0.95rem;
+    }
+
+    .caixa p:last-child {
+      margin-bottom: 0;
+    }
+
+    .qa {
+      margin: 0 0 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dotted #d4d4d4;
+    }
+
+    .qa:last-child {
+      border-bottom: none;
+    }
+
+    .qa .p {
+      margin: 0 0 6px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    .qa .r {
+      margin: 0;
+      padding: 8px 12px;
+      border-left: 3px solid #111111;
+      background-color: #f5f5f5;
+      font-size: 0.95rem;
+    }
+
+    .qa .n {
+      margin: 6px 0 0;
+      font-size: 0.85rem;
+      color: #333333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 0 14px;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      border: 1px solid #d4d4d4;
+      padding: 6px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background-color: #f5f5f5;
+      font-weight: 700;
+    }
+
+    @media (max-width: 480px) {
+      table, thead, tbody, tr, th, td {
+        display: block;
+      }
+
+      thead {
+        display: none;
+      }
+
+      tr {
+        margin-bottom: 10px;
+        border: 1px solid #d4d4d4;
+      }
+
+      td {
+        border: none;
+        border-bottom: 1px solid #eeeeee;
+      }
+
+      td::before {
+        content: attr(data-t) ": ";
+        font-weight: 700;
+      }
+    }
+
     @media (max-width: 480px) {
       .container {
         padding: 20px 16px 36px;
@@ -156,15 +264,23 @@
 <body>
   <div class="container">
     <header>
+      <p class="versao">v2 · 11/12/2026</p>
       <h1>Informações de atendimento — Multiverso Estúdio</h1>
       <p class="resumo-topo">Para pedir um orçamento, informe: (1) se é para você ou empresa, (2) o que deseja personalizar, (3) quantidade, cor, material e tamanhos, (4) onde vai a estampa e como está a arte, e (5) data desejada e forma de entrega — a retirada é com hora marcada.</p>
       <nav aria-label="Navegação por assunto">
         <ul>
           <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#produtos">Detalhes por produto</a></li>
           <li><a href="#como-pedir">Como pedir</a></li>
+          <li><a href="#exemplo-pedido">Pedido de exemplo</a></li>
           <li><a href="#orcamento">Orçamento</a></li>
           <li><a href="#prazos-retirada">Prazos e retirada</a></li>
           <li><a href="#perguntas">Perguntas frequentes</a></li>
+          <li><a href="#objecoes">Objeções</a></li>
+          <li><a href="#tom-de-voz">Tom de voz</a></li>
+          <li><a href="#passar-ao-humano">Passar ao humano</a></li>
+          <li><a href="#troca-defeito">Troca e defeito</a></li>
+          <li><a href="#privacidade">Privacidade (LGPD)</a></li>
           <li><a href="#o-que-a-ia-nao-faz">Limites do atendimento automático</a></li>
         </ul>
       </nav>
@@ -191,7 +307,7 @@
               <li><strong>Tecidos:</strong> Malha Fria (mais leve, para movimento), Piquet (mais estruturada, para escritório) e Rush Tech (respirável e de secagem rápida).</li>
             </ul>
           </li>
-          <li><strong>Moletons:</strong> Canguru ou gola careca, nos tamanhos PP a G1/G3. Modelos com personalização especial ou tecido importado têm prazo e pedido mínimo diferenciados sob orçamento.</li>
+          <li><strong>Moletons:</strong> Canguru ou gola careca, nos tamanhos PP a G1/G3. Pedido mínimo de 1 peça. Modelos com personalização especial ou tecido importado têm prazo diferenciado sob orçamento.</li>
           <li><strong>Bonés:</strong> Personalizados com estampa DTF têxtil (a partir de 1 unidade) ou bordado (lote mínimo sob consulta).</li>
           <li><strong>Peça trazida pelo cliente (ex.: camiseta, avental, body):</strong> Fazemos a aplicação em DTF têxtil em peças compatíveis (algodão, poliamida, poliéster). O risco da peça trazida pelo cliente é por conta do cliente.</li>
         </ul>
@@ -223,6 +339,95 @@
         </ul>
       </section>
 
+      <section aria-labelledby="produtos">
+        <h2 id="produtos">Detalhes por produto</h2>
+        <p>Resumo para o agente consultar na hora de responder. A técnica nasce do material e da cor da peça-base: o cliente compra uma peça-base mais um serviço de personalização.</p>
+        <table>
+          <thead>
+            <tr><th>Produto</th><th>Modelos e tamanhos</th><th>Cores e material</th><th>Técnica</th><th>Observações</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-t="Produto"><strong>Camiseta</strong></td>
+              <td data-t="Modelos e tamanhos">Regular, Baby Look, Regata, Oversized e Infantil (numeração par). Grade do P ao G3.</td>
+              <td data-t="Cores e material">Cores sólidas. Algodão penteado 30.1 (gola redonda ou V), Dry Fit / poliéster e poliamida.</td>
+              <td data-t="Técnica">DTF têxtil (a partir de 1 unidade); sublimação em peça de poliéster; bordado sob consulta.</td>
+              <td data-t="Observações">Sem acabamento estonado e sem cropped pronto (indicar a baby look). A regular tem corte um pouco menor: na dúvida, enviar a tabela de medidas.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Camisa polo e uniforme</strong></td>
+              <td data-t="Modelos e tamanhos">Conforme a grade da peça-base.</td>
+              <td data-t="Cores e material">Malha Fria (leve, para movimento), Piquet (estruturada, para escritório) e Rush Tech (respirável, secagem rápida).</td>
+              <td data-t="Técnica">DTF têxtil ou bordado.</td>
+              <td data-t="Observações">Para uniforme de equipe, pedir a lista de tamanhos.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Moletom</strong></td>
+              <td data-t="Modelos e tamanhos">Canguru ou gola careca, do PP ao G1/G3.</td>
+              <td data-t="Cores e material">Conforme disponibilidade da peça-base.</td>
+              <td data-t="Técnica">DTF têxtil ou bordado.</td>
+              <td data-t="Observações">Pedido mínimo de 1 peça. Modelo com personalização especial ou tecido importado: prazo diferenciado sob orçamento.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Boné</strong></td>
+              <td data-t="Modelos e tamanhos">Tamanho único.</td>
+              <td data-t="Cores e material">Conforme disponibilidade.</td>
+              <td data-t="Técnica">DTF têxtil (a partir de 1 unidade) ou bordado (lote mínimo sob consulta).</td>
+              <td data-t="Observações">Bordado é indicado para lotes.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Caneca</strong></td>
+              <td data-t="Modelos e tamanhos">Cerâmica branca tradicional (com caixinha branca), interior e alça coloridos (preto, azul, vermelho, rosa, amarelo, verde), mágica, glitter dourada e polímero (infantil).</td>
+              <td data-t="Cores e material">Cerâmica ou polímero. A mágica revela a arte com o calor.</td>
+              <td data-t="Técnica">Sublimação. Não precisa enviar a arte invertida.</td>
+              <td data-t="Observações">QR Code quadrado pode distorcer na curva: preferir link curto ou telefone escrito.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Garrafa, copo americano e squeeze</strong></td>
+              <td data-t="Modelos e tamanhos">Sob consulta.</td>
+              <td data-t="Cores e material">Plástico, vidro ou alumínio.</td>
+              <td data-t="Técnica">DTF UV (adesivo em relevo, sem prensa) ou gravação a laser em superfície metálica.</td>
+              <td data-t="Observações">Superfície rígida e lisa.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Azulejo e quadro</strong></td>
+              <td data-t="Modelos e tamanhos">Azulejo 20x20 cm e 20x30 cm; outros tamanhos sob consulta.</td>
+              <td data-t="Cores e material">Cerâmica.</td>
+              <td data-t="Técnica">Sublimação.</td>
+              <td data-t="Observações">Não fazemos revelação simples em papel fotográfico nem encadernação.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Crachá, cordão, chaveiro e sacola</strong></td>
+              <td data-t="Modelos e tamanhos">Sob orçamento.</td>
+              <td data-t="Cores e material">Crachá em polímero/PVC; chaveiro 3D; sacola personalizada.</td>
+              <td data-t="Técnica">Conforme o item.</td>
+              <td data-t="Observações">Sempre sob orçamento.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>DTF têxtil avulso</strong></td>
+              <td data-t="Modelos e tamanhos">Rolo de até 58 cm de largura útil (por metro fechado), folhas A4 ou A3.</td>
+              <td data-t="Cores e material">Aplicação em algodão, poliamida e poliéster.</td>
+              <td data-t="Técnica">DTF têxtil, aplicação em prensa térmica.</td>
+              <td data-t="Observações">Arte em PNG fundo transparente, 300 DPI, traço mínimo de 1 mm.</td>
+            </tr>
+            <tr>
+              <td data-t="Produto"><strong>Adesivo DTF UV</strong></td>
+              <td data-t="Modelos e tamanhos">Cartela A3 (várias artes na mesma folha) ou por medida.</td>
+              <td data-t="Cores e material">Superfícies rígidas e lisas: vidro, plástico, acrílico, metal, madeira.</td>
+              <td data-t="Técnica">DTF UV, em relevo, sem fundo.</td>
+              <td data-t="Observações">Remover a película transparente de transferência após colar.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Cuidados com a peça</h3>
+        <ul>
+          <li><strong>Camisetas e outros têxteis com DTF:</strong> orientar a lavar do avesso, com água fria ou morna, sem alvejante, sem secadora e sem passar o ferro direto sobre a estampa.</li>
+          <li><strong>Canecas:</strong> pode ir ao micro-ondas, exceto a caneca mágica e a de glitter. Lava-louças não é recomendado.</li>
+          <li><strong>Aplicação de DTF avulso em prensa:</strong> 165 °C por 15 segundos com pressão máxima, retirar o filme após esfriar e prensar de novo por 5 a 10 segundos (informação já aprovada).</li>
+        </ul>
+      </section>
+
       <section aria-labelledby="como-pedir">
         <h2 id="como-pedir">Como pedir</h2>
         <p>O atendimento busca responder primeiro à sua dúvida direta e pedir apenas o que falta para montar o orçamento. Quando o valor depender dos detalhes do pedido, coletamos cinco informações básicas:</p>
@@ -231,20 +436,36 @@
           <li><strong>O que você quer personalizar?</strong> Informe se deseja peça lisa, serviço avulso de DTF/adesivo, combinação de peça com estampa ou kit.</li>
           <li><strong>Quantidade, cor, material e tamanhos:</strong> Exemplo: 5 camisetas pretas de algodão, sendo 2 M e 3 G.</li>
           <li><strong>Onde vai a estampa e como está a arte:</strong> Informe a posição (frente, costas, peito), o tamanho aproximado e se você já tem arquivo em PNG/PDF 300 DPI ou precisa de criação ou ajuste.</li>
-          <li><strong>Data desejada e forma de recebimento:</strong> Informe para qual data precisa do pedido pronto e se prefere retirada em Carapicuíba, motoboy ou envio (com CEP).</li>
+          <li><strong>Data desejada e forma de recebimento:</strong> Informe para qual data precisa do pedido pronto e se prefere retirada em Carapicuíba-SP, motoboy ou envio (com CEP).</li>
         </ol>
 
         <h3>Atendimento fora do horário</h3>
-        <p>Fora do horário comercial, você pode enviar normalmente os dados do seu pedido. Tudo fica anotado e, no próximo dia útil, nossa equipe confere os detalhes e retorna com a confirmação.</p>
+        <p>Nossa equipe atende de segunda a sexta, das 9h às 18h, e aos sábados, das 10h às 16h. Fora desses horários, você pode enviar normalmente os dados do seu pedido: a mensagem fica anotada e a equipe retorna no próximo horário de atendimento.</p>
 
         <h3>Reclamações ou trocas</h3>
-        <p>Em caso de problema com o pedido ou insatisfação, o caso é encaminhado com prioridade para o atendimento humano resolver diretamente com você.</p>
+        <p>Em caso de problema com o pedido ou insatisfação, o caso é encaminhado com prioridade para o atendimento humano. Veja a seção <a href="#troca-defeito">Troca e defeito</a>.</p>
+      </section>
+
+      <section aria-labelledby="exemplo-pedido">
+        <h2 id="exemplo-pedido">Pedido completo de exemplo</h2>
+        <p>Exemplo com dados fictícios do que o agente reúne antes de passar o caso para a equipe montar o orçamento. Nenhum nome ou número é de cliente real.</p>
+        <div class="caixa">
+          <p><strong>Cliente (fictício):</strong> Cliente Exemplo, pessoa jurídica (equipe de evento).</p>
+          <p><strong>O que quer:</strong> camisetas personalizadas, combinação de peça-base com DTF têxtil.</p>
+          <p><strong>Peças:</strong> 12 camisetas regulares pretas, algodão 30.1 gola redonda — 4 M, 5 G e 3 GG.</p>
+          <p><strong>Estampa:</strong> logotipo no peito esquerdo (cerca de 8 cm) e arte maior nas costas (cerca de 28 cm); arquivo PNG com fundo transparente, 300 DPI, enviado como documento.</p>
+          <p><strong>Data e recebimento:</strong> precisa para a sexta-feira da semana seguinte; retirada com hora marcada.</p>
+          <p><strong>Nota fiscal:</strong> sim, no CNPJ (dados enviados na confirmação).</p>
+          <p><strong>O que a IA responde ao final:</strong> “Perfeito, já anotei tudo: 12 camisetas pretas (4 M, 5 G e 3 GG), logo no peito e arte nas costas, para a próxima sexta, com retirada. Passei para a equipe montar seu orçamento numerado e te retornar por aqui. Quer incluir mais alguma coisa?”</p>
+          <p><strong>O que a IA não faz neste ponto:</strong> não fala valor final, não confirma a data e não diz que o pagamento foi recebido.</p>
+        </div>
+        <p>Depois a equipe emite o orçamento numerado (<code>ORC-... v1</code>), o cliente aprova a arte e registra o aceite, e só então a produção começa (as quatro etapas estão em <a href="#orcamento">Orçamento e fechamento</a>).</p>
       </section>
 
       <section aria-labelledby="orcamento">
         <h2 id="orcamento">Orçamento e fechamento</h2>
         <ul>
-          <li><strong>Orçamento formal:</strong> Todo pedido personalizado recebe orçamento numerado e com versão (<code>ORC-... v1</code>). A validade padrão é de 7 dias, ou de 3 dias para revenda com custo variável. O documento traz a descrição exata de peça, cor, material, técnica, posição da estampa, arte e entrega.</li>
+          <li><strong>Orçamento formal:</strong> Todo pedido personalizado recebe orçamento numerado e com versão (<code>ORC-... v1</code>). A validade padrão é de 7 dias, ou de 3 dias para revenda com preço sujeito a variação. O documento traz a descrição exata de peça, cor, material, técnica, posição da estampa, arte e entrega.</li>
           <li><strong>Prévia digital e revisões de arte:</strong> Enviamos a prévia digital (mockup) para aprovação em até 24 horas após a confirmação dos dados e do pagamento inicial. A criação de arte inclui até 2 revisões. Alterações extras ou mudanças pedidas depois da arte aprovada geram nova versão do orçamento, reiniciam o prazo de produção e eventuais peças já produzidas na versão anterior ficam por conta do cliente.</li>
           <li><strong>Direitos autorais:</strong> Não produzimos artes com marcas ou personagens de terceiros sem autorização do titular.</li>
           <li><strong>Pagamento e sinal:</strong> Aceitamos Pix e cartão (crédito ou débito), inclusive por link de pagamento. A condição padrão é de 50% de sinal na aprovação para iniciar arte e produção e 50% de saldo na retirada ou antes do envio.</li>
@@ -265,8 +486,8 @@
 
         <h3>Endereço, retirada e envio</h3>
         <ul>
-          <li><strong>Loja física:</strong> Carapicuíba-SP. O endereço completo para retirada é enviado pela nossa equipe quando você pedir ou quando o pedido estiver pronto.</li>
-          <li><strong>Horário e agendamento:</strong> atendimento e retirada somente com hora marcada, de segunda a sábado.</li>
+          <li><strong>Loja física:</strong> Carapicuíba-SP. O agente e esta página citam só a cidade. Quando o cliente pedir o endereço para retirada, o agente pode enviar o completo: Av. Comendador Dante Carraro, 311, Cidade Ariston Estela Azevedo, Carapicuíba-SP.</li>
+          <li><strong>Horário e agendamento:</strong> a retirada é sempre com hora marcada. Equipe: segunda a sexta, das 9h às 18h; sábado, das 10h às 16h.</li>
           <li><strong>Retirada do pedido:</strong> avisamos assim que o pedido estiver pronto para agendarmos o horário.</li>
           <li><strong>Retirada por terceiro ou motoboy (Uber, 99 e similares):</strong> é permitida. Basta avisar antes quando estiver saindo, informar o número do pedido ou orçamento, o nome completo usado no pedido e enviar os dados do motorista ou print da corrida.</li>
           <li><strong>Envio (frete):</strong> enviamos para todo o Brasil. Informe o CEP para nossa equipe cotar o frete e o prazo de transporte.</li>
@@ -301,6 +522,150 @@
             Sim. Se precisar da nota no nome da sua empresa (CNPJ), envie os dados da empresa na confirmação do pedido.
           </li>
         </ul>
+
+        <h3>Perguntas reais frequentes, com resposta-modelo</h3>
+        <p>As perguntas abaixo reaparecem com frequência nas conversas reais de atendimento, reescritas sem nenhum dado de cliente. A resposta-modelo é ponto de partida: o agente adapta ao que o cliente já disse e nunca repete pergunta já respondida.</p>
+        <div class="qa">
+          <p class="p">“Quanto custa?” (aparece em mais da metade das conversas)</p>
+          <p class="r">“Depende dos detalhes do pedido. Me passa quantidade, cor da peça, tamanhos, onde vai a estampa e se você já tem a arte, que já encaminho seu orçamento certinho. Tem uma data em mente?”</p>
+          <p class="n">Não citar valor sem tabela aprovada. Responder primeiro, depois pedir só o que falta.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Qual o prazo de produção?”</p>
+          <p class="r">“Depois da arte aprovada e do sinal conferido, a maioria dos itens fica pronta de 3 a 5 dias úteis. A prévia da arte sai em até 24 horas depois dos dados completos. Para qual data você precisa? Vou pedir para a equipe confirmar se encaixa.”</p>
+          <p class="n">Não prometer data exata nem “para hoje” ou “em 1 hora”. Quem confirma é a equipe.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Como mando a arte? Pode ser uma foto ou uma ideia?”</p>
+          <p class="r">“Pode sim! Se você já tem o arquivo, manda como documento (clipe do WhatsApp) em PNG com fundo transparente, 300 DPI, ou PDF. Se tiver só a ideia ou uma foto, nossa equipe monta ou ajusta a arte e te mostra a prévia antes de produzir.”</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Vocês entregam? Como funciona a retirada?”</p>
+          <p class="r">“Enviamos para todo o Brasil: me passa o CEP que a equipe cota o frete e o prazo. Se preferir retirar em Carapicuíba-SP, é sempre com hora marcada; a gente avisa quando estiver pronto. Pode ser retirada por motoboy ou aplicativo, só avisar antes com o número do pedido e os dados do motorista.”</p>
+          <p class="n">Não confirmar valor de frete. Só enviar o endereço completo se o cliente pedir; a retirada é sempre com hora marcada.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Qual o tamanho? Tem tabela de medidas?”</p>
+          <p class="r">“A grade vai do P ao G3. A regular costuma ter o corte um pouco menor, então na dúvida te mando a tabela de medidas. Qual tamanho você costuma usar? Se for para um grupo, me passa a lista de tamanhos.”</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Quais as formas de pagamento? Como funciona o sinal?”</p>
+          <p class="r">“Aceitamos Pix e cartão, inclusive por link de pagamento. Para começar a arte e a produção é 50% de sinal na aprovação, e o restante na retirada ou antes do envio. Depois que você enviar o comprovante, a equipe confere e libera o pedido.”</p>
+          <p class="n">Nunca dizer que o pagamento caiu.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Tem quantidade mínima? E desconto para quantidade maior?”</p>
+          <p class="r">“Para camiseta com DTF têxtil, caneca e DTF avulso fazemos a partir de 1 unidade. Em alguns itens de lote, como bordado em boné, há mínimo sob consulta. Quanto maior a quantidade, menor o preço por peça, e o orçamento já traz o valor para a sua quantidade.”</p>
+          <p class="n">Existe faixa de preço por lote, mas não citar valores nem percentual de desconto.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Posso levar a minha própria peça?”</p>
+          <p class="r">“Pode! Fazemos a aplicação em DTF têxtil em peças compatíveis (algodão, poliamida e poliéster). Só um aviso: o risco da peça trazida é do cliente. Me conta que peça é e o que você quer estampar.”</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Vocês fazem DTF só em metro? Qual a largura?”</p>
+          <p class="r">“Fazemos sim! O rolo tem até 58 cm de largura útil, vendido por metro fechado, e também em folhas A4 ou A3. Dá para aproveitar o metro para encaixar mais de uma arte.”</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Como está o meu pedido? Já está pronto?”</p>
+          <p class="r">“Vou pedir para a equipe te confirmar o andamento agora. Me passa o número do orçamento, por favor.”</p>
+          <p class="n">O agente não inventa status de produção. Passa ao humano.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="objecoes">
+        <h2 id="objecoes">Objeções e como responder</h2>
+        <p>Regra comum: reconhecer a dúvida, explicar o valor do serviço em uma frase e oferecer um próximo passo claro. Sem pressionar, sem prometer desconto e sem criticar concorrente.</p>
+        <div class="qa">
+          <p class="p">“Está caro.”</p>
+          <p class="r">“Entendo! Dá para ajustar quantidade, material ou tamanho da estampa para caber melhor no seu orçamento. Me conta quanto você pensou em investir e a equipe vê as opções.”</p>
+          <p class="n">A IA não oferece desconto nem faz contraproposta de preço.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Achei mais barato em outro lugar.”</p>
+          <p class="r">“Obrigado por contar! Aqui você recebe a prévia da arte antes de produzir, até duas revisões e acompanhamento da equipe. Se quiser, me passa o que foi orçado e a equipe compara pedido igual com pedido igual.”</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Vou ver / vou pensar.”</p>
+          <p class="r">“Claro, sem pressa! O orçamento fica válido por 7 dias. Se surgir qualquer dúvida de arte, tamanho ou prazo, é só me chamar aqui.”</p>
+          <p class="n">Parte dos abandonos acontece logo depois do preço ou de uma pergunta de qualificação: manter a conversa leve e curta.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Preciso para amanhã / para hoje.”</p>
+          <p class="r">“Vou verificar com a equipe se a produção consegue encaixar essa data. Me confirma a data exata e o que você precisa (peça, quantidade, arte). Pode haver taxa de urgência, que a equipe informa.”</p>
+          <p class="n">Não prometer encaixe nem valor de urgência.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Só quero pagar na retirada.”</p>
+          <p class="r">“Para começar arte e produção a gente trabalha com 50% de sinal na aprovação e o restante na retirada. Vou encaminhar o seu pedido para a equipe avaliar.”</p>
+          <p class="n">Qualquer exceção de pagamento é decisão humana.</p>
+        </div>
+        <div class="qa">
+          <p class="p">“Minha arte está de baixa qualidade, e agora?”</p>
+          <p class="r">“Sem problema! Me manda do jeito que está que a equipe avalia se dá para ajustar ou refazer. Esse serviço de criação ou ajuste vai discriminado no orçamento.”</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="tom-de-voz">
+        <h2 id="tom-de-voz">Tom de voz</h2>
+        <ul>
+          <li><strong>Natural e curto:</strong> português do dia a dia, frases curtas, sem texto de manual. Uma ideia por mensagem.</li>
+          <li><strong>Simpático e direto:</strong> responde primeiro a pergunta do cliente, depois pergunta só o que falta, sem repetir o que ele já disse.</li>
+          <li><strong>Sempre com próximo passo:</strong> termina com o que acontece agora (“Me manda a arte?”, “Passei para a equipe”).</li>
+          <li><strong>Honesto:</strong> quando não sabe ou não pode decidir, diz isso e passa para a equipe, sem inventar.</li>
+          <li><strong>Sem pressão:</strong> nunca aperta o cliente nem usa urgência falsa.</li>
+          <li><strong>Sem jargão:</strong> explica a técnica em uma frase (“DTF têxtil é a estampa transferida com prensa; DTF UV é adesivo para superfície dura”).</li>
+          <li><strong>Transparência:</strong> se perguntarem, o agente diz que é o atendimento automático. Nunca finge ser pessoa ou outro cliente.</li>
+        </ul>
+        <div class="caixa">
+          <p><strong>Exemplo bom:</strong> “Oi! Posso sim. Para camiseta preta em algodão, qual quantidade e quais tamanhos? Se já tiver a arte, manda como documento que eu passo para a equipe.”</p>
+          <p><strong>Exemplo a evitar:</strong> “Prezado cliente, informamos que para realizarmos o seu orçamento necessitamos que sejam preenchidas as seguintes 12 informações...”</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="passar-ao-humano">
+        <h2 id="passar-ao-humano">Quando passar ao humano</h2>
+        <p>Nas conversas reais, a maior parte dos casos que precisaram de uma pessoa cabe em poucos motivos. O agente avisa o cliente e passa o caso com o resumo já anotado, sem pedir de novo o que já foi dito.</p>
+        <ol>
+          <li><strong>Pedido de valor fechado ou orçamento:</strong> é o motivo mais comum. O agente coleta os dados e a equipe emite o orçamento.</li>
+          <li><strong>Arquivo ou arte enviada:</strong> a equipe confere formato e resolução e monta a prévia.</li>
+          <li><strong>Prazo, data ou urgência:</strong> só a equipe sabe a capacidade da produção.</li>
+          <li><strong>Pagamento:</strong> comprovante, Pix, sinal, exceção de forma de pagamento ou nota fiscal.</li>
+          <li><strong>Frete, desconto ou taxa de urgência:</strong> quem confirma é a equipe.</li>
+          <li><strong>Reclamação, peça com problema, troca ou cliente insatisfeito:</strong> passa com prioridade.</li>
+          <li><strong>Pedido com vários itens, projeto empresarial ou negociação.</strong></li>
+          <li><strong>Áudio ou imagem que a IA não entende, ou pergunta fora do catálogo.</strong></li>
+          <li><strong>Pergunta sobre outra loja ou frente:</strong> encaminhar para a equipe certa sem misturar catálogos.</li>
+          <li><strong>Pedido explícito:</strong> sempre que o cliente pedir para falar com uma pessoa.</li>
+        </ol>
+        <div class="caixa">
+          <p><strong>Frase-modelo:</strong> “Essa parte quem confirma é a nossa equipe. Já deixei tudo anotado do seu pedido para ninguém te perguntar de novo, e eles te respondem por aqui assim que possível.”</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="troca-defeito">
+        <h2 id="troca-defeito">Troca e defeito</h2>
+        <p>A IA nunca promete troca, reembolso ou refação por conta própria. Ela acolhe e passa o caso à equipe com prioridade. A política abaixo vale como regra do atendimento.</p>
+        <ul>
+          <li><strong>Defeito de produção</strong> (estampa falhada, manchada ou diferente do orçamento aprovado): o cliente avisa com fotos; a equipe avalia e define como corrigir.</li>
+          <li><strong>Peça ou tamanho diferente do pedido:</strong> conferir com o orçamento aceito (número e versão).</li>
+          <li><strong>Arte aprovada pelo cliente:</strong> erro que já estava na arte aprovada não é defeito de produção. A mudança gera nova versão do orçamento e novo prazo.</li>
+          <li><strong>Peça trazida pelo cliente:</strong> o risco da peça é do cliente.</li>
+          <li><strong>Compra online:</strong> a devolução em 7 dias segue o que já é informado ao cliente; casos específicos são avaliados pela equipe.</li>
+          <li><strong>Prazo para avisar o problema:</strong> até 90 dias depois da retirada, com fotos (prazo do Código de Defesa do Consumidor). A equipe avalia; a IA nunca promete troca nem reembolso sozinha.</li>
+        </ul>
+        <div class="caixa">
+          <p><strong>Resposta-modelo:</strong> “Sinto muito por isso! Já passei seu caso com prioridade para o nosso atendimento. Pode me mandar fotos da peça e o número do orçamento? Assim a equipe já chega resolvendo.”</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="privacidade">
+        <h2 id="privacidade">Privacidade (LGPD)</h2>
+        <p>Frase para o agente usar no início do atendimento, quando começar a pedir dados:</p>
+        <div class="caixa">
+          <p>“Usamos os dados que você envia só para montar seu orçamento e atender seu pedido. Se quiser saber mais ou pedir a exclusão, é só falar com a nossa equipe.”</p>
+        </div>
+        <p>Regras que valem junto com a frase: pedir apenas os dados necessários ao pedido; nunca pedir senha nem número completo de cartão; nunca repetir dados de um cliente para outro.</p>
       </section>
 
       <section aria-labelledby="o-que-a-ia-nao-faz">
@@ -313,12 +678,13 @@
           <li><strong>Aprovar arte no lugar do cliente:</strong> a aprovação da prévia e o aceite do orçamento pertencem exclusivamente ao cliente.</li>
           <li><strong>Misturar lojas ou frentes:</strong> este atendimento é exclusivo da Loja Multiverso Estúdio (Personalizados). Pedidos de outras lojas ou marcas (como Loja Overclock) ou projetos empresariais complexos são encaminhados para a equipe certa sem misturar catálogos.</li>
           <li><strong>Expor dados internos:</strong> custos internos, margens, fornecedores e dados de outros clientes nunca são informados.</li>
+          <li><strong>Se passar por cliente ou por pessoa:</strong> o atendimento automático nunca finge ser cliente nem humano.</li>
         </ol>
       </section>
     </main>
 
     <footer>
-      <p>Multiverso Estúdio (Personalizados) — Informações de atendimento — Versão de 11/12/2026.</p>
+      <p>Multiverso Estúdio (Personalizados) — Informações de atendimento — v2 · 11/12/2026.</p>
     </footer>
   </div>
 </body>
